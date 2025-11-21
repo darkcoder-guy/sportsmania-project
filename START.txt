@@ -1,0 +1,126 @@
+╔══════════════════════════════════════════════════════════╗
+║   🏏 COLLEGE CRICKET DEMO - START HERE! 🏏              ║
+╚══════════════════════════════════════════════════════════╝
+
+🚀 QUICK START (3 Steps)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Start MongoDB:
+   macOS:    brew services start mongodb-community
+   Linux:    sudo systemctl start mongodb
+   Windows:  Start MongoDB service
+
+2. Start Backend (Terminal 1):
+   npm run server
+
+   Wait for:
+   ✅ MongoDB Connected
+   🚀 Server running on http://localhost:3001
+
+3. Start Frontend (Terminal 2):
+   npm run dev
+
+   Opens: http://localhost:5173
+
+
+📖 WHAT YOU CAN DO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TEAMS Tab:
+  ✓ Create teams
+  ✓ Add players with roles to any team
+  ✓ Edit squads anytime
+  ✓ Delete teams
+
+SCHEDULE Tab:
+  ✓ Single Match - Schedule 1 match
+  ✓ Batch - Generate Round-Robin tournament
+  ✓ View all fixtures in table
+  ✓ Delete matches
+
+
+🎬 5-MINUTE DEMO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Login as admin
+
+2. Teams → Create 4 teams:
+   • Warriors CC
+   • Knights CC
+   • Thunder CC
+   • Lions CC
+
+3. Teams → Add players:
+   • Click "Edit Squad" on each team
+   • Add 5-6 players with roles
+   • Watch squad count update
+
+4. Schedule → Single Match:
+   • Warriors vs Knights
+   • Select tomorrow's date
+   • Click "Schedule Match"
+
+5. Schedule → Round-Robin:
+   • Switch to "Batch" mode
+   • Select all 4 teams
+   • Click "Generate Round-Robin"
+   • 6 matches created instantly!
+
+6. View Fixtures Table:
+   • Shows all 7 matches
+   • Can delete any match
+
+
+📚 DOCUMENTATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+COLLEGE_CRICKET_DEMO.md  - Detailed guide
+DEMO_SUMMARY.txt         - Feature overview
+
+
+🔧 TROUBLESHOOTING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+MongoDB not connected?
+→ brew services start mongodb-community
+
+Port 3001 in use?
+→ lsof -ti:3001 | xargs kill -9
+
+Backend not loading?
+→ Check .env has: VITE_API_URL=http://localhost:3001
+
+
+✅ WHAT'S WORKING
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Create College Cricket teams
+✓ Add/remove players with 4 roles
+✓ Schedule single matches
+✓ Generate round-robin tournaments
+✓ View all fixtures
+✓ Delete teams and matches
+✓ Real-time UI updates
+✓ MongoDB persistence
+
+
+❌ WHAT'S DISABLED
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✗ International T20 (commented out)
+✗ CSV import (commented out)
+✗ Football & Basketball (out of scope)
+
+
+🎉 YOU'RE READY!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Just run:
+  Terminal 1: npm run server
+  Terminal 2: npm run dev
+
+Then demo! 🏏
+
+╔══════════════════════════════════════════════════════════╗
+║  Simple • Clean • Fully Working • Ready to Demo! 🎯     ║
+╚══════════════════════════════════════════════════════════╝
